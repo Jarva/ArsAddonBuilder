@@ -5,5 +5,10 @@
   "disabled": false,
   "cf_id": 950506,
   "color": "#f39c12",
-  "dependencies": []
+  "dependencies": [
+    {
+      "cf_id": 5694215,
+      "name": "caelus"
+    }
+  ]
 }
